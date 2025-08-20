@@ -1,0 +1,16 @@
+META-INF/
+META-INF/MANIFEST.MF
+com/
+com/exist/
+com/exist/app/
+META-INF/maven/
+META-INF/maven/com.exist.app/
+META-INF/maven/com.exist.app/ascii-app/
+com/exist/app/Element.class
+com/exist/app/FileIO.class
+com/exist/app/InputUtil.class
+com/exist/app/Main.class
+com/exist/app/TableService.class
+com/exist/app/TableServiceImpl.class
+META-INF/maven/com.exist.app/ascii-app/pom.xml
+META-INF/maven/com.exist.app/ascii-app/pom.properties
